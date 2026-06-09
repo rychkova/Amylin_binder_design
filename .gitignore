@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# AF2 timestamped run directories (large; outputs summarised in CSVs)
+data/AF2_initial_guess_results/[0-9]*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
